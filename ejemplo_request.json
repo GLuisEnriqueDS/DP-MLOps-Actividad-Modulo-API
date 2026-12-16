@@ -1,0 +1,6 @@
+{
+  "dataset": "house_prices",
+  "features_table": "selected_features",
+  "input_table": "xtest",
+  "output_table": "predictions_audit"
+}

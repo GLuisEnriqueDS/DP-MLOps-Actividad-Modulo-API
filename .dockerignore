@@ -1,0 +1,11 @@
+# Nada de esto hace falta dentro de la imagen
+__pycache__/
+.venv/
+env/
+.git/
+.env
+*.md
+*.json
+datos/
+tests/
+img/

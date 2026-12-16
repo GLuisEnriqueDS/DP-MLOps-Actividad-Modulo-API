@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy<2
+scikit-learn==1.4.2
+joblib
+pyarrow<18
+google-cloud-bigquery
+db-dtypes
+tzdata

@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+env/
+.env
+*.key.json
+*-sa.json
+credentials*.json
+.pytest_cache/
+
+# Capturas y documentos de entrega (se entregan aparte; muestran correos y datos de la cuenta)
+*.docx
+*.pdf
+capturas/
